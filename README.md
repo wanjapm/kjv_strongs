@@ -1,6 +1,6 @@
 # KJV & Strong's Dictionary
 
-Open the site in your browser on your device, choose "Add to Home screen", then tap **"Save whole Bible for offline use".**
+Open the [site](https://wanjapm.github.io/kjv_strongs/) in the browser on your device, choose **"Add to Home screen"**, then tap **"Save whole Bible for offline use".**
 
 ## Inspiration
 I used to use the KJV and Strong's jwpub archive by [erykjj](https://github.com/erykjj/jwpublib) until due to copy right and proprietery reasons he brought these down. 
