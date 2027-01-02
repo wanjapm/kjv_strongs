@@ -12,7 +12,7 @@ async function route(){
     $("#title").textContent="Books";
     const grid=(a,z)=>`<div class="grid">${IDS.slice(a,z).map((id,k)=>`<a href="#${id}">${NAMES[a+k]}</a>`).join("")}</div>`;
     m.innerHTML=`<h2>Hebrew-Aramaic Scriptures</h2>${grid(0,39)}<h2>Christian Greek Scriptures</h2>${grid(39,66)}
-    <p><button class="more" id="offline">Save whole Bible for offline use</button></p><p><small>Text: King James Version with Strong’s tags from github.com/kaiserlik/kjv. Dictionaries: Open Scriptures Strong’s, CC BY-SA.</small></p>`;
+    <p><button class="more" id="offline">Save whole Bible for offline use</button></p><p><small>Text: King James Version with Strong’s tags from github.com/kaiserlik/kjv, with missing verse endings restored from github.com/1John419/kjs. Dictionaries: Open Scriptures Strong’s, CC BY-SA.</small></p>`;
     return;
   }
   const book=await get(b),n=+c;
@@ -53,7 +53,7 @@ document.addEventListener("click",async e=>{
     t.textContent="Saving…";
     try{await navigator.serviceWorker.ready;const all=[...IDS];
       for(const p of["H","G"])for(let k=0;k<=(p=="H"?17:11);k++)all.push("d-"+p+k,"o-"+p+k);
-      for(const n of all){const r=await fetch(`data/${n}.json`);if(!r.ok)throw 0;await(await caches.open("kjv-v1")).put(`data/${n}.json`,r)}
+      for(const n of all){const r=await fetch(`data/${n}.json`);if(!r.ok)throw 0;await(await caches.open("kjv-v2")).put(`data/${n}.json`,r)}
       t.textContent="Saved for offline use"}
     catch{t.textContent="Saving failed. Tap to try again"}
   }

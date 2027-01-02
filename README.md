@@ -1,4 +1,4 @@
-# KJV & Strong's Dictionary
+# KJV & Strong's Interlinear Bible Dictionary
 
 Open the [site](https://wanjapm.github.io/kjv_strongs/) in the browser on your device, choose **"Add to Home screen"**, then tap **"Save whole Bible for offline use".**
 
@@ -9,6 +9,8 @@ I found the Dictionary a useful supplement.
 
 ### Sources
 The tagged KJV comes from [kaiserlik/kjv](https://github.com/kaiserlik/kjv)
+However, this text had cut off the ends of over 3,000 verses, losing words as well as numbers.
+The restored endings come from [1John419/kjs](https://github.com/1John419/kjs), which is published under the GPL-3.0 licence.
 I am still checking if the text is accurate so please check a few familiar verses against a printed KJV or digital KJV.
 
 
